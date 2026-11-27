@@ -1,3 +1,6 @@
-<main>Hi admin {{ title() }}</main>
+<main>
+  Hi admin {{ title() }}
+  <button pButton (click)="title.set('Hello world!')">Change title</button>
+</main>
 
 <router-outlet />

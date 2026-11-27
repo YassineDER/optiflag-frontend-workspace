@@ -5,6 +5,8 @@
   "private": true,
   "scripts": {
     "build": "turbo build",
+    "build:admin": "pnpm --filter @optiflag/admin build",
+    "build:web": "pnpm --filter @optiflag/web build",
     "dev:web": "pnpm --filter @optiflag/web dev",
     "dev:admin": "pnpm --filter @optiflag/admin dev",
     "start": "turbo dev",
@@ -24,10 +26,10 @@
   },
   "type": "module",
   "devDependencies": {
-    "turbo": "^2.10.9",
-    "prettier": "^3.8.1"
+    "prettier": "^3.8.1",
+    "turbo": "^2.10.9"
   },
   "dependencies": {
-    "tslib": "^2.8.1"
+    "tslib": "catalog:"
   }
 }
